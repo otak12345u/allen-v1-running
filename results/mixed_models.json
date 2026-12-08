@@ -1,0 +1,121 @@
+[
+  {
+    "model": "reviewed",
+    "re_formula": "1+log_speed",
+    "fixed": "stimulus_hz ~ log_speed * high",
+    "cluster": "session_id",
+    "layer_vc": "0 + C(layer) within session",
+    "nobs": 7110,
+    "group_count": 19,
+    "converged": true,
+    "llf": -9578.47064926523,
+    "point": 0.15229595399321771,
+    "ci": [
+      0.13412136362316504,
+      0.1704705443632704
+    ],
+    "cov_re": [
+      [
+        0.7750405543279811,
+        0.052276204705209044
+      ],
+      [
+        0.052276204705209044,
+        0.09433739345527571
+      ]
+    ],
+    "cov_re_names": [
+      "Group",
+      "log_speed"
+    ],
+    "eigenvalues": [
+      0.09034612165870638,
+      0.7790318261245505
+    ],
+    "layer_variance": 0.4933903193597883,
+    "residual_variance": 0.8008825407866961,
+    "warnings": [],
+    "iterations": 10,
+    "max_abs_optimizer_gradient": 1.680997913117536e-06
+  },
+  {
+    "model": "random_intercept",
+    "re_formula": "1",
+    "fixed": "stimulus_hz ~ log_speed * high",
+    "cluster": "session_id",
+    "layer_vc": "0 + C(layer) within session",
+    "nobs": 7110,
+    "group_count": 19,
+    "converged": true,
+    "llf": -9844.428127900206,
+    "point": 0.1520399785173853,
+    "ci": [
+      0.13309386968182046,
+      0.17098608735295012
+    ],
+    "cov_re": [
+      [
+        1.1864280578391733
+      ]
+    ],
+    "cov_re_names": [
+      "Group"
+    ],
+    "eigenvalues": [
+      1.1864280578391733
+    ],
+    "layer_variance": 0.4919768806354134,
+    "residual_variance": 0.8714146110610806,
+    "warnings": [],
+    "iterations": 8,
+    "max_abs_optimizer_gradient": 1.253676612330124e-06
+  },
+  {
+    "model": "random_interaction",
+    "re_formula": "1+log_speed+log_speed:high",
+    "fixed": "stimulus_hz ~ log_speed * high",
+    "cluster": "session_id",
+    "layer_vc": "0 + C(layer) within session",
+    "nobs": 7110,
+    "group_count": 19,
+    "converged": true,
+    "llf": -9412.127304309022,
+    "point": 0.1443579488409842,
+    "ci": [
+      0.04416193097345324,
+      0.2445539667085152
+    ],
+    "cov_re": [
+      [
+        0.7635252509121173,
+        0.04728645071761867,
+        0.008473067142788832
+      ],
+      [
+        0.04728645071761867,
+        0.09930220340135665,
+        -0.014381139692900034
+      ],
+      [
+        0.008473067142788832,
+        -0.014381139692900034,
+        0.04201160959088318
+      ]
+    ],
+    "cov_re_names": [
+      "Group",
+      "log_speed",
+      "log_speed:high"
+    ],
+    "eigenvalues": [
+      0.03807713467408271,
+      0.09981091238547703,
+      0.7669510168447974
+    ],
+    "layer_variance": 0.494326625931327,
+    "residual_variance": 0.7580902446657328,
+    "warnings": [],
+    "iterations": 12,
+    "max_abs_optimizer_gradient": 3.161587709484247e-06
+  }
+]

@@ -1,0 +1,200 @@
+{
+  "786091066": [],
+  "774875821": [],
+  "768515987": [],
+  "771160300": [],
+  "781842082": [],
+  "766640955": [],
+  "767871931": [],
+  "771990200": [
+    [
+      4533.23,
+      4596.15,
+      "[b'EcephysProbe' b'773654728' b'probeC']"
+    ]
+  ],
+  "778240327": [],
+  "794812542": [],
+  "778998620": [],
+  "789848216": [],
+  "787025148": [],
+  "831882777": [],
+  "793224716": [
+    [
+      2739.0,
+      2790.0,
+      "[b'EcephysSession' b'793224716' b'stimulus']"
+    ]
+  ],
+  "779839471": [],
+  "835479236": [],
+  "829720705": [],
+  "839557629": [],
+  "840012044": [
+    [
+      611.5,
+      613.5,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      630.5,
+      631.5,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      643.0,
+      647.5,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      737.0,
+      739.0,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      787.0,
+      791.0,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      1623.0,
+      1625.0,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      2104.5,
+      2107.0,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      4344.5,
+      4346.5,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ],
+    [
+      7264.5,
+      7266.0,
+      "[b'EcephysSession' b'840012044' b'all_probes']"
+    ]
+  ],
+  "839068429": [],
+  "821695405": [],
+  "816200189": [],
+  "847657808": [
+    [
+      408.0,
+      409.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      1469.0,
+      1475.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      1647.5,
+      1649.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3517.5,
+      3525.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3590.0,
+      3593.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3838.0,
+      3840.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3864.0,
+      3869.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3894.0,
+      3899.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      3990.0,
+      4005.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      4973.5,
+      4980.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      4998.5,
+      4999.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5092.0,
+      5094.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5197.0,
+      5198.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5257.0,
+      5259.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5352.5,
+      5357.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5693.0,
+      5694.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      5984.5,
+      5986.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      6823.0,
+      6825.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      7806.5,
+      7808.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      7898.0,
+      7899.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      7920.0,
+      7921.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      8844.5,
+      8846.0,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ],
+    [
+      9618.0,
+      9619.5,
+      "[b'EcephysSession' b'847657808' b'all_probes']"
+    ]
+  ]
+}

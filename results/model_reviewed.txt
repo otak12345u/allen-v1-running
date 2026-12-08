@@ -1,0 +1,20 @@
+             Mixed Linear Model Regression Results
+===============================================================
+Model:              MixedLM   Dependent Variable:   stimulus_hz
+No. Observations:   7110      Method:               REML       
+No. Groups:         19        Scale:                0.8009     
+Min. group size:    169       Log-Likelihood:       -9578.4706 
+Max. group size:    520       Converged:            Yes        
+Mean group size:    374.2                                      
+---------------------------------------------------------------
+                      Coef. Std.Err.   z    P>|z| [0.025 0.975]
+---------------------------------------------------------------
+Intercept             5.097    0.223 22.856 0.000  4.660  5.534
+log_speed             0.483    0.072  6.670 0.000  0.341  0.625
+high                  0.415    0.027 15.567 0.000  0.363  0.467
+log_speed:high        0.152    0.009 16.424 0.000  0.134  0.170
+Group Var             0.775    0.329                           
+Group x log_speed Cov 0.052    0.081                           
+log_speed Var         0.094    0.037                           
+layer Var             0.493    0.081                           
+===============================================================
